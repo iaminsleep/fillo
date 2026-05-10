@@ -1,0 +1,28 @@
+@import "./interface.css";
+
+:host {
+  display: block;
+  position: relative;
+  height: 100%;
+  min-height: 480px;
+  overflow: hidden;
+  color-scheme: dark;
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: var(--text-body--line-height);
+  font-feature-settings: "ss01" 0, "kern" 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+[data-fillo-root] {
+  height: 100%;
+}
+[data-fillo-sheet] {
+  position: absolute;
+}
+
+[data-fillo-sheet="bottom"] {
+  max-height: 80%;
+}

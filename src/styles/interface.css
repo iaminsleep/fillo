@@ -1,0 +1,249 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --font-handwriting: "Caveat", cursive;
+  --font-handwriting-2: "Marck Script", cursive;
+  --font-handwriting-3: "Bad Script", cursive;
+  --font-times: "Fillo Serif", "Times New Roman", Times, serif;
+  --font-arial: "Fillo Sans", Arial, Helvetica, sans-serif;
+
+  --color-background: #12161c;
+  --color-foreground: #edf0f5;
+  --color-popover: #202832;
+  --color-popover-foreground: #edf0f5;
+  --color-primary: #f5b83d;
+  --color-primary-foreground: #12161c;
+  --color-primary-hover: color-mix(in srgb, var(--color-primary) 88%, white);
+  --color-primary-pressed: color-mix(in srgb, var(--color-primary) 90%, black);
+  --color-accent-ink: var(--color-primary);
+  --color-accent-soft: color-mix(in srgb, var(--color-primary) 13%, var(--color-surface));
+  --color-accent-line: color-mix(in srgb, var(--color-primary) 72%, var(--color-surface));
+  --color-secondary: #202832;
+  --color-secondary-foreground: #edf0f5;
+  --color-muted: #202832;
+  --color-muted-foreground: #a5afbd;
+  --color-destructive: #f87171;
+  --color-success: #4ade80;
+  --color-warning: var(--color-primary);
+  --color-border: #34404d;
+  --color-control-line: #64758a;
+  --color-switch-thumb: var(--color-foreground);
+  --color-ring: var(--color-accent-line);
+  --color-surface: #191f27;
+  --color-elevated: #202832;
+  --color-control: transparent;
+  --color-canvas: #101319;
+  --color-field-line: color-mix(in srgb, var(--color-primary) 80%, transparent);
+  --color-field: color-mix(in srgb, var(--color-primary) 9%, transparent);
+  --color-field-selected: color-mix(in srgb, var(--color-primary) 23%, transparent);
+  --color-field-border-hover: var(--color-primary);
+  --color-success-border-hover: #1f9e55;
+  --color-destructive-border-hover: #d34a4a;
+  --color-scrim: rgb(0 0 0 / 0.6);
+  --color-placeholder-ink: rgb(0 0 0 / 0.25);
+  --color-paper-ink: #000000;
+  --color-diff-added: #4ade80;
+  --color-diff-removed: #f87171;
+  --color-diff-moved: #38bdf8;
+  --color-diff-resized: var(--color-primary);
+  --color-diff-restyled: var(--color-muted-foreground);
+  --color-surface-raised: #1d242d;
+  --color-line: #2b3540;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --shadow-popover: var(--elevation-popover);
+  --shadow-dialog: var(--elevation-dialog);
+  --shadow-panel: var(--elevation-panel);
+  --shadow-raised: var(--elevation-raised);
+  --shadow-float: var(--elevation-float);
+  --shadow-paper: var(--elevation-paper);
+  --shadow-swatch: var(--elevation-swatch);
+  --text-micro: 12px;
+  --text-micro--line-height: 1.45;
+  --text-small: 13px;
+  --text-small--line-height: 1.5;
+  --text-body: 14px;
+  --text-body--line-height: 1.55;
+  --text-ui: 14px;
+  --text-ui--line-height: 20px;
+  --text-title: 20px;
+  --text-title--line-height: 1.35;
+  --text-display: 36px;
+  --text-display--line-height: 1.15;
+  --text-display--letter-spacing: -0.018em;
+}
+@layer base {
+  :root,
+  :host {
+    --switch-thumb-shadow: 0 0 #0000;
+    --elevation-popover: 0 4px 12px -2px rgb(0 0 0 / 0.45), 0 2px 4px -2px rgb(0 0 0 / 0.35);
+    --elevation-dialog: 0 24px 48px -12px rgb(0 0 0 / 0.65), 0 8px 16px -8px rgb(0 0 0 / 0.4);
+    --elevation-panel: 0 8px 20px -6px rgb(0 0 0 / 0.22), 0 2px 6px -2px rgb(0 0 0 / 0.14);
+    --elevation-raised: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px -16px rgb(0 0 0 / 0.6);
+    --elevation-float: 0 2px 4px rgb(0 0 0 / 0.28), 0 16px 40px -20px rgb(0 0 0 / 0.75);
+    --elevation-paper: 0 1px 0 rgb(255 255 255 / 0.06), 0 24px 60px -24px rgb(0 0 0 / 0.85);
+    --elevation-swatch: inset 0 0 0 1px rgb(243 244 246 / 0.28);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-ring;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible,
+  [role="button"]:focus-visible {
+    @apply outline-none;
+  }
+}
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-muted-foreground) transparent;
+}
+@utility material {
+  background-color: var(--color-surface);
+}
+@utility material-hover {
+  background-color: var(--color-elevated);
+}
+@utility material-float {
+  background-color: var(--color-surface-raised);
+  box-shadow: var(--shadow-float);
+}
+@utility selected-control {
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent-ink);
+}
+@utility stage {
+  background-color: var(--color-canvas);
+}
+
+@keyframes fillo-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes fillo-indeterminate {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(300%);
+  }
+}
+
+@keyframes fillo-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes fillo-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes fillo-ping {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--color-primary) 50%, transparent);
+  }
+  100% {
+    box-shadow: 0 0 0 7px color-mix(in srgb, var(--color-primary) 0%, transparent);
+  }
+}
+@keyframes fillo-sheen {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@utility animate-in {
+  animation: fillo-in 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@utility animate-rise {
+  animation: fillo-rise 460ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+:host([data-fillo-scheme="light"]),
+[data-fillo-scheme="light"] {
+  color-scheme: light;
+
+  --color-background: #f4f6f9;
+  --color-foreground: #19222e;
+  --color-accent-ink: var(--color-foreground);
+  --color-accent-soft: color-mix(in srgb, var(--color-primary) 32%, var(--color-surface));
+  --color-accent-line: var(--color-primary);
+  --color-ring: var(--color-muted-foreground);
+  --color-popover: #ffffff;
+  --color-popover-foreground: #19222e;
+  --color-secondary: #eaf0f5;
+  --color-secondary-foreground: #19222e;
+  --color-muted: #eaf0f5;
+  --color-muted-foreground: #515f70;
+  --color-surface: #ffffff;
+  --color-surface-raised: #f3f6f9;
+  --color-elevated: #eaf0f5;
+  --color-line: #e3e9f0;
+  --color-border: #ccd6e1;
+  --color-control-line: #808c9a;
+  --color-switch-thumb: var(--color-surface);
+  --switch-thumb-shadow: inset 0 0 0 1px var(--color-control-line);
+  --color-control: #f7f9fc;
+  --color-canvas: #e4eaf1;
+  --color-destructive: #b52e23;
+  --color-success: #12663b;
+  --color-destructive-border-hover: #9c2d22;
+  --color-success-border-hover: #10693a;
+  --color-diff-added: #12663b;
+  --color-diff-removed: #c0392b;
+  --color-diff-moved: #0369a1;
+
+  --color-scrim: rgb(23 26 33 / 0.32);
+  --elevation-popover: 0 4px 12px -2px rgb(23 26 33 / 0.12), 0 2px 4px -2px rgb(23 26 33 / 0.08);
+  --elevation-dialog: 0 24px 48px -12px rgb(23 26 33 / 0.18), 0 8px 16px -8px rgb(23 26 33 / 0.1);
+  --elevation-panel: 0 8px 20px -6px rgb(23 26 33 / 0.1), 0 2px 6px -2px rgb(23 26 33 / 0.06);
+  --elevation-raised: 0 1px 2px rgb(23 26 33 / 0.06), 0 8px 24px -16px rgb(23 26 33 / 0.14);
+  --elevation-float: 0 2px 4px rgb(23 26 33 / 0.07), 0 16px 40px -20px rgb(23 26 33 / 0.18);
+  --elevation-paper: 0 0 0 1px rgb(23 26 33 / 0.06), 0 12px 32px -16px rgb(23 26 33 / 0.25);
+  --elevation-swatch: inset 0 0 0 1px rgb(23 26 33 / 0.22);
+}

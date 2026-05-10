@@ -1,0 +1,20 @@
+@import "./styles/interface.css";
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  html,
+  body,
+  #root {
+    @apply h-full min-h-full bg-background text-foreground antialiased;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+    font-feature-settings: "ss01" 0, "kern" 1;
+  }
+}
