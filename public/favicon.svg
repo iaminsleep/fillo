@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="168 143 419 419" role="img">
+  <title>Fillo</title>
+  <desc>A document with a folded corner, three lines, and a pen.</desc>
+  <path d="M224,150 L428,150 L480,202 L480,466 A24,24 0 0 1 456,490 L224,490 A24,24 0 0 1 200,466 L200,174 A24,24 0 0 1 224,150 Z"
+        fill="#191f27" stroke="#f5b83d" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M428,150 L480,202 L428,202 Z" fill="#f5b83d" fill-opacity="0.32"/>
+  <line x1="224" y1="290" x2="444" y2="290" stroke="#f5b83d" stroke-width="14" stroke-linecap="round"/>
+  <line x1="224" y1="330" x2="404" y2="330" stroke="#f5b83d" stroke-width="14" stroke-linecap="round"/>
+  <line x1="224" y1="370" x2="334" y2="370" stroke="#f5b83d" stroke-width="14" stroke-linecap="round"/>
+  <polygon points="334,370 398,468.2 560,560 441.8,416.2" fill="#f5b83d"/>
+  <line x1="334" y1="370" x2="428.9" y2="449.8" stroke="#0f1115" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="401.8" cy="427" r="8" fill="#0f1115"/>
+</svg>
