@@ -1,0 +1,138 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "width": 595,
+      "height": 842,
+      "fields": [
+        {
+          "id": "field_1",
+          "type": "text",
+          "label": "Full name",
+          "x": 56,
+          "y": 162,
+          "width": 483,
+          "height": 18,
+          "style": {
+            "font_family": "handwriting",
+            "font_size": 12,
+            "font_weight": "normal",
+            "align": "left",
+            "color": "black"
+          },
+          "required": false,
+          "multiline": false
+        },
+        {
+          "id": "field_2",
+          "type": "date",
+          "label": "Date of birth",
+          "x": 56,
+          "y": 222,
+          "width": 240,
+          "height": 18,
+          "style": {
+            "font_family": "handwriting",
+            "font_size": 12,
+            "font_weight": "normal",
+            "align": "left",
+            "color": "black"
+          },
+          "required": false,
+          "multiline": false
+        },
+        {
+          "id": "field_3",
+          "type": "text",
+          "label": "Phone",
+          "x": 56,
+          "y": 282,
+          "width": 240,
+          "height": 18,
+          "style": {
+            "font_family": "handwriting",
+            "font_size": 12,
+            "font_weight": "normal",
+            "align": "left",
+            "color": "black"
+          },
+          "required": false,
+          "multiline": false
+        },
+        {
+          "id": "field_4",
+          "type": "text",
+          "label": "Address",
+          "x": 56,
+          "y": 342,
+          "width": 483,
+          "height": 18,
+          "style": {
+            "font_family": "handwriting",
+            "font_size": 12,
+            "font_weight": "normal",
+            "align": "left",
+            "color": "black"
+          },
+          "required": false,
+          "multiline": false
+        },
+        {
+          "id": "field_5",
+          "type": "multiline",
+          "label": "Notes",
+          "x": 56,
+          "y": 402,
+          "width": 483,
+          "height": 96,
+          "style": {
+            "font_family": "handwriting",
+            "font_size": 12,
+            "font_weight": "normal",
+            "align": "left",
+            "color": "black",
+            "line_height": 26
+          },
+          "required": false,
+          "multiline": true
+        },
+        {
+          "id": "field_6",
+          "type": "text",
+          "label": "Signature",
+          "x": 101.59,
+          "y": 562,
+          "width": 122.35,
+          "height": 18,
+          "style": {
+            "font_family": "handwriting",
+            "font_size": 12,
+            "font_weight": "normal",
+            "align": "left",
+            "color": "black"
+          },
+          "required": false,
+          "multiline": false
+        },
+        {
+          "id": "field_7",
+          "type": "date",
+          "label": "Date",
+          "x": 275.62,
+          "y": 562,
+          "width": 77.86,
+          "height": 18,
+          "style": {
+            "font_family": "handwriting",
+            "font_size": 12,
+            "font_weight": "normal",
+            "align": "left",
+            "color": "black"
+          },
+          "required": false,
+          "multiline": false
+        }
+      ]
+    }
+  ]
+}
