@@ -14,7 +14,8 @@
   "scripts": {
     "dev": "vite dev",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "speech-model": "node --env-file-if-exists=.env scripts/fetch-speech-model.mjs"
   },
   "dependencies": {
     "@cantoo/fontkit": "2.0.12",
