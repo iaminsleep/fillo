@@ -38,7 +38,7 @@ export default defineConfig({
       name: "fillo-license-notices",
       apply: "build",
       generateBundle() {
-        for (const fileName of ["LICENSE"]) {
+        for (const fileName of ["LICENSE", "THIRD_PARTY_NOTICES.md"]) {
           const source = readFileSync(new URL(fileName, import.meta.url), "utf8")
             .replaceAll("public/licenses/", "licenses/");
           this.emitFile({ type: "asset", fileName, source });
