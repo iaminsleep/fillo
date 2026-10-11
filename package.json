@@ -12,9 +12,10 @@
     "node": "^20.19.0 || ^22.13.0 || >=24.0.0"
   },
   "scripts": {
-    "dev": "vite dev",
-    "build": "vite build",
-    "preview": "vite preview",
+    "dev": "node --env-file-if-exists=.env node_modules/vite/bin/vite.js dev",
+    "start": "node --env-file-if-exists=.env scripts/serve.mjs",
+    "build": "tsc --noEmit && vite build && vite build --config vite.config.worker.ts --outDir dist/speech-model --no-emptyOutDir",
+    "preview": "node --env-file-if-exists=.env node_modules/vite/bin/vite.js preview",
     "speech-model": "node --env-file-if-exists=.env scripts/fetch-speech-model.mjs"
   },
   "dependencies": {
