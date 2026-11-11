@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Host application — embed demo</title>
+    <link rel="stylesheet" href="/fonts.css" />
+
+    <style>
+      :root {
+        color-scheme: light;
+        --host-accent: #6b5cff;
+      }
+      body {
+        margin: 0;
+        background: #ffffff;
+        color: #15151a;
+        font-family: Georgia, "Times New Roman", serif;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 20px 28px;
+        border-bottom: 1px solid #e4e4ec;
+      }
+      h1 {
+        font-size: 22px;
+      }
+      .host-button {
+        padding: 10px 18px;
+        border: 2px solid var(--host-accent);
+        border-radius: 999px;
+        background: var(--host-accent);
+        color: #fff;
+        font: inherit;
+        font-size: 15px;
+        cursor: pointer;
+      }
+      main {
+        padding: 24px 28px 40px;
+      }
+      .host-actions {
+        display: flex;
+        align-items: flex-start;
+        gap: 16px;
+        margin-bottom: 12px;
+      }
+      #events {
+        flex: 1;
+        margin: 0;
+        min-height: 44px;
+        padding: 8px 10px;
+        border: 1px solid #e4e4ec;
+        border-radius: 8px;
+        background: #fbfbfd;
+        font: 12px/1.5 ui-monospace, monospace;
+        white-space: pre-wrap;
+      }
+      #fillo {
+        height: 78vh;
+        border: 1px solid #e4e4ec;
+        border-radius: 12px;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Practice CRM</h1>
+      <button class="host-button" type="button">Host button</button>
+    </header>
+    <main>
+      <p>Student record with an embedded document editor.</p>
+      <div id="fillo"></div>
+    </main>
+    <script type="module" src="./host.tsx"></script>
+  </body>
+</html>
