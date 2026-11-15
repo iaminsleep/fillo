@@ -1,0 +1,28 @@
+name: fillo
+
+services:
+  model-fetch:
+    profiles: [setup]
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile
+      target: model-fetch
+    environment:
+      FILLO_SPEECH_MODEL_BASE_URL: ${FILLO_SPEECH_MODEL_BASE_URL:-}
+    volumes:
+      - ${FILLO_SPEECH_MODEL_DIR:-./.speech-model}:/app/.speech-model
+
+  web:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile
+      args:
+        VITE_LOCALE: ${VITE_LOCALE:-}
+        VITE_REPOSITORY_URL: ${VITE_REPOSITORY_URL:-}
+    ports:
+      - "${FILLO_BIND_ADDRESS:-127.0.0.1}:${FILLO_PORT:-3333}:8080"
+    volumes:
+      - ${FILLO_SPEECH_MODEL_DIR:-./.speech-model}:/srv/fillo/speech-model:ro
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
