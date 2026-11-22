@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a bug.
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Use a sample or redacted PDF.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Fillo version, browser and operating system
+      placeholder: "0.1.0, Chrome on Windows, Docker"
+    validations:
+      required: true
